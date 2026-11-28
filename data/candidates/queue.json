@@ -2,6 +2,37 @@
   "version": 1,
   "entries": [
     {
+      "id": 1475822819,
+      "full_name": "Nico-cop/luotianyi-qwen3-14b-beta",
+      "desc": "洛天依 · Qwen3-14B 角色对话模型（公测版）",
+      "stars": 0,
+      "language": null,
+      "pushed_at": "2026-11-28T17:21:50Z",
+      "archived": false,
+      "fork": false,
+      "score": 131,
+      "signals": [
+        "core",
+        "description:strong",
+        "name:strong",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "name:strong",
+        "readme:strong"
+      ],
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-11-28",
+      "issue": null
+    },
+    {
       "id": 1463908725,
       "full_name": "mistrain1128/rainlove-opensource",
       "desc": "Luo Tianyi’s Japanese cover of “Rain Love” — ACE Studio vocal project, subtitle scripts, and MV shot prompts. A non-commercial fan project. ｜ 洛天依《雨爱》日语翻唱的 ACE Studio 调教工程、字幕脚本与 MV 分镜提示词。非商业同人作品。",
