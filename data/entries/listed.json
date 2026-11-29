@@ -168,8 +168,8 @@
       "category": "community-site",
       "desc": "洛天依陪跑应用 - 节拍器 + 心率监测 + 音乐播放 + 语音引导的跑步健身 Web 应用",
       "stars": 12,
-      "language": "HTML",
-      "pushed_at": "2026-11-28T14:11:44Z",
+      "language": "Java",
+      "pushed_at": "2026-11-29T15:07:05Z",
       "archived": false,
       "fork": false,
       "added_at": "2026-11-08",
@@ -286,6 +286,24 @@
       ]
     },
     {
+      "id": 1261787530,
+      "full_name": "fyf-buaa/LuoTianyi-db",
+      "aliases": [],
+      "category": "data-tools",
+      "desc": "洛天依（LuoTianyi）为主，以及和其相关的中V知识。包括：音乐，创作者，演唱会，活动，人设，世界观，角色观，重要的时间和事件节点等等...",
+      "stars": 6,
+      "language": "Python",
+      "pushed_at": "2026-11-29T15:18:17Z",
+      "archived": false,
+      "fork": false,
+      "added_at": "2026-11-08",
+      "source": "curation",
+      "evidence": [
+        "github-search",
+        "score:161"
+      ]
+    },
+    {
       "id": 425279639,
       "full_name": "JingyuNankin/StatisticsOfChineseVirtualSingers",
       "aliases": [],
@@ -371,24 +389,6 @@
       "source": "queue-review",
       "evidence": [
         "curated from candidate queue"
-      ]
-    },
-    {
-      "id": 1261787530,
-      "full_name": "fyf-buaa/LuoTianyi-db",
-      "aliases": [],
-      "category": "data-tools",
-      "desc": "洛天依（LuoTianyi）为主，以及和其相关的中V知识。包括：音乐，创作者，演唱会，活动，人设，世界观，角色观，重要的时间和事件节点等等...",
-      "stars": 4,
-      "language": "PowerShell",
-      "pushed_at": "2026-07-01T16:18:10Z",
-      "archived": false,
-      "fork": false,
-      "added_at": "2026-11-08",
-      "source": "curation",
-      "evidence": [
-        "github-search",
-        "score:161"
       ]
     },
     {

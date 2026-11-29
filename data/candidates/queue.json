@@ -299,6 +299,35 @@
       "issue": null
     },
     {
+      "id": 1336702649,
+      "full_name": "baobao1270/lrc-sharing-vc-albums",
+      "desc": "LRC sharing website for Chinese VOCALOID albums",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-11-29T17:03:48Z",
+      "archived": false,
+      "fork": false,
+      "score": 39,
+      "signals": [
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "issue": null
+    },
+    {
       "id": 1445333047,
       "full_name": "jinyiwei2012/VocaloidTTS",
       "desc": "Windows 桌面中文语调教工具：文本与拼音生成 VOCALOID VSQX，支持 X Studio 3、OpenUTAU 等工程导出。MIT 开源。",
