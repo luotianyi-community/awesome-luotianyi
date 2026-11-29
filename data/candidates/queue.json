@@ -7,7 +7,7 @@
       "desc": "洛天依 · Qwen3-14B 角色对话模型（公测版）",
       "stars": 0,
       "language": null,
-      "pushed_at": "2026-11-28T17:21:50Z",
+      "pushed_at": "2026-11-29T03:09:43Z",
       "archived": false,
       "fork": false,
       "score": 131,
@@ -29,7 +29,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "issue": {
         "number": 34,
         "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/34",
@@ -534,7 +534,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "issue": null
     },
     {
@@ -543,7 +543,7 @@
       "desc": "小本子考研个人网站 · 个人备考自用（每日任务 / 学习计时 / 作息安排 / 通话边界记录）。个人使用，非公开内容，页面需口令访问。",
       "stars": 1,
       "language": "JavaScript",
-      "pushed_at": "2026-11-21T08:50:31Z",
+      "pushed_at": "2026-11-29T01:43:21Z",
       "archived": false,
       "fork": false,
       "score": 31,
@@ -561,7 +561,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-12",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-11-29",
       "issue": null
     },
     {
@@ -588,7 +588,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "issue": null
     },
     {
@@ -615,7 +615,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "issue": null
     },
     {
@@ -669,7 +669,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "issue": null
     },
     {
