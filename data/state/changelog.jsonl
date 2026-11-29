@@ -332,3 +332,5 @@
 {"at":"2026-11-28T14:41:07Z","action":"catalog-scan","scanned":24,"queued":2,"excluded":0,"updated":1,"water":"2026-11-28"}
 {"at":"2026-11-28T20:57:37Z","action":"radar-scan","scanned":11,"queued":0,"excluded":0,"skipped":11,"watermark":"2026-11-28"}
 {"at":"2026-11-28T23:03:39Z","action":"catalog-scan","scanned":30,"queued":1,"excluded":0,"updated":0,"water":"2026-11-28"}
+{"at":"2026-11-29T02:08:09Z","action":"radar-scan","scanned":14,"queued":0,"excluded":0,"skipped":14,"watermark":"2026-11-29"}
+{"at":"2026-11-29T02:08:10Z","action":"issue-open","repo":"Nico-cop/luotianyi-qwen3-14b-beta","number":34}
