@@ -109,6 +109,35 @@
       }
     },
     {
+      "id": 1477527355,
+      "full_name": "kindedddddddddddit/aliyun-luotianyi",
+      "desc": "",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-11-30T08:07:43Z",
+      "archived": false,
+      "fork": false,
+      "score": 76,
+      "signals": [
+        "core",
+        "name:strong",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "name:strong",
+        "readme:strong"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "issue": null
+    },
+    {
       "id": 1457754149,
       "full_name": "wwwsh111/dsh-music",
       "desc": "",
@@ -304,7 +333,7 @@
       "desc": "LRC sharing website for Chinese VOCALOID albums",
       "stars": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-11-29T17:03:48Z",
+      "pushed_at": "2026-11-30T11:42:43Z",
       "archived": false,
       "fork": false,
       "score": 39,
