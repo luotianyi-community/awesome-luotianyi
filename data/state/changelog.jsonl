@@ -344,3 +344,5 @@
 {"at":"2026-11-30T04:52:53Z","action":"catalog-scan","scanned":27,"queued":0,"excluded":0,"updated":0,"water":"2026-11-30"}
 {"at":"2026-11-30T11:41:26Z","action":"radar-scan","scanned":18,"queued":0,"excluded":0,"skipped":18,"watermark":"2026-11-30"}
 {"at":"2026-11-30T17:39:14Z","action":"catalog-scan","scanned":13,"queued":1,"excluded":0,"updated":0,"water":"2026-11-30"}
+{"at":"2026-12-01T02:16:03Z","action":"radar-scan","scanned":24,"queued":0,"excluded":0,"skipped":24,"watermark":"2026-12-01"}
+{"at":"2026-12-01T02:16:04Z","action":"issue-open","repo":"kindedddddddddddit/aliyun-luotianyi","number":36}
