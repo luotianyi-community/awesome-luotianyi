@@ -332,6 +332,35 @@
       "issue": null
     },
     {
+      "id": 997808324,
+      "full_name": "Luotianyi-0712/Luotianyi-0712.github.io",
+      "desc": "",
+      "stars": 0,
+      "language": "Astro",
+      "pushed_at": "2026-12-02T08:41:58Z",
+      "archived": false,
+      "fork": false,
+      "score": 43,
+      "signals": [
+        "core",
+        "name:strong",
+        "readme:none"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "name:strong",
+        "readme:none"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "issue": null
+    },
+    {
       "id": 1336702649,
       "full_name": "baobao1270/lrc-sharing-vc-albums",
       "desc": "LRC sharing website for Chinese VOCALOID albums",
@@ -656,7 +685,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "issue": null
     },
     {
@@ -765,6 +794,33 @@
       ],
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-26",
+      "issue": null
+    },
+    {
+      "id": 1479289324,
+      "full_name": "tito-xiao/tianyin",
+      "desc": "天音是一个 Windows 音乐播放器，支持哔哩哔哩视频音轨、Excel 在线曲库与本地音乐。",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-01T12:35:19Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
       "issue": null
     },
     {
