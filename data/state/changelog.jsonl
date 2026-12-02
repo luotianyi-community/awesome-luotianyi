@@ -350,3 +350,4 @@
 {"at":"2026-12-01T19:34:10Z","action":"radar-scan","scanned":32,"queued":0,"excluded":0,"skipped":31,"watermark":"2026-12-01"}
 {"at":"2026-12-01T23:00:08Z","action":"refresh-metadata","touched":101,"read":0}
 {"at":"2026-12-02T09:39:36Z","action":"catalog-scan","scanned":28,"queued":2,"excluded":0,"updated":0,"water":"2026-12-02"}
+{"at":"2026-12-02T16:14:27Z","action":"radar-scan","scanned":38,"queued":0,"excluded":0,"skipped":37,"watermark":"2026-12-02"}
