@@ -206,6 +206,40 @@
       }
     },
     {
+      "id": 997808324,
+      "full_name": "Luotianyi-0712/Luotianyi-0712.github.io",
+      "desc": "",
+      "stars": 0,
+      "language": "Astro",
+      "pushed_at": "2026-12-03T15:35:06Z",
+      "archived": false,
+      "fork": false,
+      "score": 55,
+      "signals": [
+        "core",
+        "name:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog",
+        "radar"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "name:strong",
+        "readme:none",
+        "commit:b65f7b0:Merge pull request #7 from Luotianyi-0712/dependabot-npm_and"
+      ],
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-03",
+      "issue": {
+        "number": 37,
+        "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/37",
+        "created_at": "2026-12-03"
+      }
+    },
+    {
       "id": 1466393067,
       "full_name": "YYYYYuno/gouzhi-qishi-mv",
       "desc": "洛天依/ilem《勾指起誓》小克 × DeepSeek 同人 MV 工程：代码逐帧画世界（HyperFrames + Canvas 2D）+ GPT 角色立绘，由 Claude Code 制作",
@@ -329,35 +363,6 @@
       ],
       "first_seen": "2026-11-14",
       "last_seen": "2026-11-19",
-      "issue": null
-    },
-    {
-      "id": 997808324,
-      "full_name": "Luotianyi-0712/Luotianyi-0712.github.io",
-      "desc": "",
-      "stars": 0,
-      "language": "Astro",
-      "pushed_at": "2026-12-03T07:58:16Z",
-      "archived": false,
-      "fork": false,
-      "score": 43,
-      "signals": [
-        "core",
-        "name:strong",
-        "readme:none"
-      ],
-      "category_suggestion": "data-tools",
-      "sources": [
-        "catalog"
-      ],
-      "evidence": [
-        "github-search",
-        "core",
-        "name:strong",
-        "readme:none"
-      ],
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-03",
       "issue": null
     },
     {
