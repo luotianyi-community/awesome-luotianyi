@@ -427,6 +427,35 @@
       "issue": null
     },
     {
+      "id": 1483782931,
+      "full_name": "Gonghysin/clawd-3d",
+      "desc": "Voxel Clawd (Claude Code mascot) in 13 character skins: VOCALOID, MyGO!!!!!, Ave Mujica — three.js viewer + multi-colour 3MF",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-04T17:04:29Z",
+      "archived": false,
+      "fork": false,
+      "score": 39,
+      "signals": [
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "issue": null
+    },
+    {
       "id": 1445333047,
       "full_name": "jinyiwei2012/VocaloidTTS",
       "desc": "Windows 桌面中文语调教工具：文本与拼音生成 VOCALOID VSQX，支持 X Studio 3、OpenUTAU 等工程导出。MIT 开源。",
@@ -893,7 +922,7 @@
       "desc": "自我介绍的站点",
       "stars": 2,
       "language": "HTML",
-      "pushed_at": "2026-11-20T13:35:05Z",
+      "pushed_at": "2026-12-04T14:15:31Z",
       "archived": false,
       "fork": false,
       "score": 31,
@@ -911,7 +940,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-21",
+      "last_seen": "2026-12-04",
       "issue": null
     },
     {
