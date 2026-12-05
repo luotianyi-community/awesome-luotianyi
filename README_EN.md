@@ -135,7 +135,7 @@ Bonuses: a README, a LICENSE, a commit within the last 12 months, stars ≥ 3.
 
 - [luotianyi-dev/luotianyi-random-lyric](https://github.com/luotianyi-dev/luotianyi-random-lyric) `★11 · Python` — 此项目提供了一个 洛天依 的经典曲目歌词选段的数据库，并以此实现了一个获得随机歌词的程序。
 - [luotianyi-dev/stickers-luotianyi-http-code](https://github.com/luotianyi-dev/stickers-luotianyi-http-code) `★8 · Python` — 洛天依 HTTP 状态码表情包生成
-- [fyf-buaa/LuoTianyi-db](https://github.com/fyf-buaa/LuoTianyi-db) `★6 · Python` — 洛天依（LuoTianyi）为主，以及和其相关的中V知识。包括：音乐，创作者，演唱会，活动，人设，世界观，角色观，重要的时间和事件节点等等...
+- [fyf-buaa/LuoTianyi-db](https://github.com/fyf-buaa/LuoTianyi-db) `★7 · Python` — 洛天依（LuoTianyi）为主，以及和其相关的中V知识。包括：音乐，创作者，演唱会，活动，人设，世界观，角色观，重要的时间和事件节点等等...
 - [JingyuNankin/StatisticsOfChineseVirtualSingers](https://github.com/JingyuNankin/StatisticsOfChineseVirtualSingers) `★6` — Statistics of Chinese Virtual Singers，中文虚拟歌手调查。主要用于发布中文虚拟歌手领域有关数据。
 - [Jobsecond/pigeon-pv-list](https://github.com/Jobsecond/pigeon-pv-list) `★5` — 洛天依、言和《鸽子》PV 集合索引
 - [MeetWq/vocal-album-list](https://github.com/MeetWq/vocal-album-list) `★5` — 中V & SV 相关专辑列表，数据主要来自 VocaDB

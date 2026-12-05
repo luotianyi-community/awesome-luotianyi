@@ -142,6 +142,35 @@
       }
     },
     {
+      "id": 1484350488,
+      "full_name": "hxj720614-bit/vka-gacha",
+      "desc": "V家传说抽卡，中文和日文 VOCALOID 曲库，每日更新。",
+      "stars": 0,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-05T05:51:42Z",
+      "archived": false,
+      "fork": false,
+      "score": 72,
+      "signals": [
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "issue": null
+    },
+    {
       "id": 1366974010,
       "full_name": "dabaizuihei/dabaizuihei",
       "desc": "dabaizuihei's Personal Repository",
@@ -652,7 +681,7 @@
       "desc": "",
       "stars": 0,
       "language": "Go",
-      "pushed_at": "2026-11-25T08:48:59Z",
+      "pushed_at": "2026-12-05T13:18:08Z",
       "archived": false,
       "fork": false,
       "score": 31,
@@ -670,7 +699,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-05",
       "issue": null
     },
     {
@@ -949,7 +978,7 @@
       "desc": "自我介绍的站点",
       "stars": 2,
       "language": "HTML",
-      "pushed_at": "2026-12-05T04:15:18Z",
+      "pushed_at": "2026-12-05T12:25:15Z",
       "archived": false,
       "fork": false,
       "score": 31,
