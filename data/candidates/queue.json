@@ -147,7 +147,7 @@
       "desc": "V家传说抽卡，中文和日文 VOCALOID 曲库，每日更新。",
       "stars": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-12-06T12:00:36Z",
+      "pushed_at": "2026-12-07T13:26:35Z",
       "archived": false,
       "fork": false,
       "score": 72,
@@ -436,7 +436,7 @@
       "desc": "LRC sharing website for Chinese VOCALOID albums",
       "stars": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-11-30T11:42:43Z",
+      "pushed_at": "2026-12-07T13:14:11Z",
       "archived": false,
       "fork": false,
       "score": 39,
@@ -456,7 +456,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-07",
       "issue": null
     },
     {
