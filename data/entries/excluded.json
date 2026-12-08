@@ -392,6 +392,12 @@
       "at": "2026-11-08"
     },
     {
+      "id": 1488103979,
+      "full_name": "luotianyi-dev/drivebrowser",
+      "reason": "name collision only: no luotianyi signal in description/topics/readme",
+      "at": "2026-12-08"
+    },
+    {
       "id": 337998328,
       "full_name": "Luotianyi0712/Luotianyi0712.github.io",
       "reason": "curated out: not strongly related to Luo Tianyi",

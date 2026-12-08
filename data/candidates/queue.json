@@ -147,7 +147,7 @@
       "desc": "V家传说抽卡，中文和日文 VOCALOID 曲库，每日更新。",
       "stars": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-12-07T13:26:35Z",
+      "pushed_at": "2026-12-08T14:31:29Z",
       "archived": false,
       "fork": false,
       "score": 72,
@@ -173,6 +173,33 @@
         "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/39",
         "created_at": "2026-12-05"
       }
+    },
+    {
+      "id": 1488666467,
+      "full_name": "Aoi-Karlin/astrbot_plugin_vcpedia",
+      "desc": "VCPedia 中V百科：歌曲/歌手/P主资料卡、今日寿星、殿堂曲、助攻榜、周刊与站内搜索。",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-08T15:36:14Z",
+      "archived": false,
+      "fork": false,
+      "score": 56,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "issue": null
     },
     {
       "id": 1366974010,
@@ -542,6 +569,33 @@
       ],
       "first_seen": "2026-11-12",
       "last_seen": "2026-12-06",
+      "issue": null
+    },
+    {
+      "id": 1488669435,
+      "full_name": "Aoi-Karlin/astrbot_plugin_luoyiba",
+      "desc": "洛一把 · 中V猜曲：曲目猜猜看、闪耀的 Producer、资历问答、歌曲大排序与曲库查询。",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-08T15:38:29Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
       "issue": null
     },
     {
@@ -920,6 +974,33 @@
       ],
       "first_seen": "2026-11-13",
       "last_seen": "2026-11-26",
+      "issue": null
+    },
+    {
+      "id": 1343534216,
+      "full_name": "suhuizhizhou/suhzious_local_music",
+      "desc": "一个使用 Tkinter 和 VLC 构建的简单本地桌面音乐播放器。",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-08T08:28:49Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "audio-assets",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
       "issue": null
     },
     {
