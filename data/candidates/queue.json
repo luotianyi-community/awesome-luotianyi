@@ -203,7 +203,11 @@
       ],
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-09",
-      "issue": null
+      "issue": {
+        "number": 41,
+        "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/41",
+        "created_at": "2026-12-10"
+      }
     },
     {
       "id": 1488666467,
