@@ -72,6 +72,41 @@
       }
     },
     {
+      "id": 1492688844,
+      "full_name": "SomeVincentZyuMaths/luo-tianyi-chuang-pv",
+      "desc": "🪟 张卡斯 feat. 洛天依《窗》非商业粉丝二创 PV · 渲染源码与版本备份 🎼",
+      "stars": 1,
+      "language": "Python",
+      "pushed_at": "2026-12-11T22:18:56Z",
+      "archived": false,
+      "fork": false,
+      "score": 126,
+      "signals": [
+        "core",
+        "description:strong",
+        "name:strong",
+        "readme:strong",
+        "topics:strong",
+        "topics:weak"
+      ],
+      "category_suggestion": "audio-assets",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong",
+        "name:strong",
+        "readme:strong",
+        "topics:strong",
+        "topics:weak"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "issue": null
+    },
+    {
       "id": 1463908725,
       "full_name": "mistrain1128/rainlove-opensource",
       "desc": "Luo Tianyi’s Japanese cover of “Rain Love” — ACE Studio vocal project, subtitle scripts, and MV shot prompts. A non-commercial fan project. ｜ 洛天依《雨爱》日语翻唱的 ACE Studio 调教工程、字幕脚本与 MV 分镜提示词。非商业同人作品。",
@@ -144,6 +179,35 @@
       }
     },
     {
+      "id": 1492776846,
+      "full_name": "hd80606b/VSinger-song-splitter",
+      "desc": "一个用于给VSinger歌切的通用skill+工具",
+      "stars": 0,
+      "language": "Python",
+      "pushed_at": "2026-12-11T20:12:22Z",
+      "archived": false,
+      "fork": false,
+      "score": 100,
+      "signals": [
+        "description:strong",
+        "name:strong",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "description:strong",
+        "name:strong",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "issue": null
+    },
+    {
       "id": 1477527355,
       "full_name": "kindedddddddddddit/aliyun-luotianyi",
       "desc": "",
@@ -182,7 +246,7 @@
       "desc": "V家传说抽卡，中文和日文 VOCALOID 曲库，每日更新。",
       "stars": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-12-10T18:15:00Z",
+      "pushed_at": "2026-12-11T19:39:55Z",
       "archived": false,
       "fork": false,
       "score": 72,
@@ -215,7 +279,7 @@
       "desc": "班级积分大师 · 课堂积分管理 / Electron + MIT 开源。1.2.0：洛天依、重音テト、初音未来、罗小黑在线音色，管理员感知安装器。",
       "stars": 0,
       "language": "HTML",
-      "pushed_at": "2026-12-10T13:15:27Z",
+      "pushed_at": "2026-12-11T11:03:13Z",
       "archived": false,
       "fork": false,
       "score": 66,
@@ -1226,7 +1290,7 @@
       "desc": "自我介绍的站点",
       "stars": 2,
       "language": "HTML",
-      "pushed_at": "2026-12-06T02:26:42Z",
+      "pushed_at": "2026-12-11T14:41:55Z",
       "archived": false,
       "fork": false,
       "score": 31,
@@ -1244,7 +1308,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-11",
       "issue": null
     },
     {
