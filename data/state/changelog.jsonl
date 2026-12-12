@@ -403,3 +403,5 @@
 {"at":"2026-12-11T22:35:13Z","action":"catalog-scan","scanned":27,"queued":2,"excluded":0,"updated":0,"water":"2026-12-11"}
 {"at":"2026-12-12T04:15:55Z","action":"radar-scan","scanned":55,"queued":0,"excluded":0,"skipped":54,"watermark":"2026-12-12"}
 {"at":"2026-12-12T04:15:56Z","action":"issue-open","repo":"SomeVincentZyuMaths/luo-tianyi-chuang-pv","number":45}
+{"at":"2026-12-12T12:47:18Z","action":"exclude","repo":"soycodetrail/deepseek-harness-plugins","id":1333636092,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-12T12:47:23Z","action":"catalog-scan","scanned":36,"queued":1,"excluded":1,"updated":0,"water":"2026-12-12"}

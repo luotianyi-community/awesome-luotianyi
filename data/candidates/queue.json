@@ -103,7 +103,7 @@
         "topics:weak"
       ],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "issue": {
         "number": 45,
         "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/45",
@@ -208,7 +208,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "issue": null
     },
     {
@@ -270,7 +270,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "issue": {
         "number": 39,
         "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/39",
@@ -283,7 +283,7 @@
       "desc": "班级积分大师 · 课堂积分管理 / Electron + MIT 开源。1.2.0：洛天依、重音テト、初音未来、罗小黑在线音色，管理员感知安装器。",
       "stars": 0,
       "language": "HTML",
-      "pushed_at": "2026-12-11T11:03:13Z",
+      "pushed_at": "2026-12-12T04:22:57Z",
       "archived": false,
       "fork": false,
       "score": 66,
@@ -305,7 +305,7 @@
         "topics:weak"
       ],
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "issue": {
         "number": 41,
         "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/41",
@@ -506,9 +506,9 @@
       "id": 1335912966,
       "full_name": "kingOfSoySauce/dsh-skin-market",
       "desc": "浏览、搜索、安装并管理 DSH 皮肤",
-      "stars": 358,
+      "stars": 359,
       "language": "TypeScript",
-      "pushed_at": "2026-12-10T23:31:19Z",
+      "pushed_at": "2026-12-12T05:47:16Z",
       "archived": false,
       "fork": false,
       "score": 50,
@@ -526,7 +526,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "issue": {
         "number": 42,
         "url": "https://github.com/luotianyi-community/awesome-luotianyi/issues/42",
@@ -746,6 +746,33 @@
       ],
       "first_seen": "2026-11-12",
       "last_seen": "2026-11-12",
+      "issue": null
+    },
+    {
+      "id": 1489748291,
+      "full_name": "0721luo/one-line-chorus",
+      "desc": "",
+      "stars": 1,
+      "language": "JavaScript",
+      "pushed_at": "2026-12-12T12:18:53Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
       "issue": null
     },
     {
@@ -1294,7 +1321,7 @@
       "desc": "自我介绍的站点",
       "stars": 2,
       "language": "HTML",
-      "pushed_at": "2026-12-11T14:41:55Z",
+      "pushed_at": "2026-12-12T12:25:49Z",
       "archived": false,
       "fork": false,
       "score": 31,
@@ -1312,7 +1339,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "issue": null
     },
     {
@@ -1348,7 +1375,7 @@
       "desc": "",
       "stars": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-12-10T05:35:31Z",
+      "pushed_at": "2026-12-12T04:06:46Z",
       "archived": false,
       "fork": false,
       "score": 31,
@@ -1366,7 +1393,7 @@
         "readme:strong"
       ],
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "issue": null
     },
     {
